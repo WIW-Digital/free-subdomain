@@ -6,6 +6,6 @@
   },
   "record": {
     "CNAME": "edge.domain-forward.com",
-    "proxied": true
+    "proxied": false
   }
 }
