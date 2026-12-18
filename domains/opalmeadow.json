@@ -1,0 +1,1 @@
+{"description":"Email forwarding","owner":{"username":"tom2126-512515125fa"},"record":{"MX":[{"priority":0,"value":"mx1.forwardemail.net"},{"priority":0,"value":"mx2.forwardemail.net"}],"TXT":["forward-email=1179229492@qq.com","v=spf1 a include:spf.forwardemail.net -all"]}}
